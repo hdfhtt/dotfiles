@@ -45,13 +45,16 @@ Use the Conventional Commits format: `type: description`
 * Measurement units are acceptable (e.g. ms, KB, px).
 * Do not end with a period.
 * Focus on the primary logical change.
+* Never join two changes with "and"; split them into separate commits instead.
+* Use "and" only inside a single name or fixed phrase, such as "drag and drop" or "terms and conditions".
+* Treat other joiners the same way: "&", "plus", "as well as", and a comma listing two changes.
 * Avoid generic messages such as "Update code" or "Fix bugs".
 * Prefer concise, descriptive wording.
 * Avoid snakeCase or CamelCase terms.
 
 ### Commit Grouping
 
-If there are multiple independent logical changes, group files into separate atomic commits. Group by logical concern, not by directory or file type, and do not split tightly related changes.
+If there are multiple independent logical changes, group files into separate atomic commits. Group by logical concern, not by directory or file type, and do not split tightly related changes. If a description needs "and" to cover everything, the files belong in separate commits.
 
 Output exactly:
 
@@ -80,3 +83,4 @@ Do not output anything else.
 * refactor: Trim auth middleware chain
 * chore: Remove unused request helper code
 * perf: Improve search result sort speed
+* feat: Add terms and conditions page
