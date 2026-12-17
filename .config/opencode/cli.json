@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "catppuccin-oled",
+    "mode": "dark"
+  },
+  "diffs": {
+    "wrap": "word"
+  },
+  "terminal": {
+    "title": false
+  },
+  "session": {
+    "sidebar": "auto",
+    "scrollbar": false,
+    "thinking": "hide",
+    "verbosity": "low",
+    "image_preview": false,
+    "tps": true,
+    "new_location": "launch",
+    "permissions": "prompt"
+  },
+  "animations": true,
+  "tabs": {
+    "mode": "off",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "keybinds": {
+    "model.cycle_favorite": "tab"
+  },
+  "plugins": [
+    "/home/admin/.config/opencode/no-home-logo",
+    "/home/admin/opencode-plugins/opencode-session-time"
+  ]
+}
