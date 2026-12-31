@@ -9,27 +9,33 @@ Survey the current project and produce one self-contained HTML page that
 presents it: what it is, how it is built, and how it fits together. These
 pages are called project artifacts.
 
-## Ask First
+## Action
 
-Ask this before anything else, on every invocation of this skill, worded
-exactly as written here:
-
-> Create a new project artifact, update the existing one, or replace it?
-
-Offer exactly these options, in this order:
+Decide between three actions:
 
 * **Create new** — write a fresh artifact alongside any that already exist.
 * **Update existing** — revise the current artifact in place, keeping its
   sections and structure.
 * **Replace existing** — overwrite the current artifact from scratch.
 
+When the request already states which one, do it without asking.
+
+Otherwise ask, worded exactly as written here:
+
+> Create a new project artifact, update the existing one, or replace it?
+
 Rules:
 
-* Ask even when the project has no artifact yet, and never reword the
-  question to reflect what is already there.
+* Treat the action as stated only when the request names it: "create a new
+  artifact", "update the artifact", "replace it", "regenerate it from
+  scratch". The skill's own name is not a statement of intent; a bare
+  invocation with no further instruction still gets the question.
+* Ask when the wording is ambiguous or could mean more than one action.
+* Never reword the question to reflect what is already on disk, and ask
+  even when the project has no artifact yet.
 * Wait for the answer. Do not survey or write before it arrives.
 * When nothing exists yet, update and replace both fall back to creating
-  the first artifact.
+  the first artifact, silently and without asking.
 
 ## Survey
 
